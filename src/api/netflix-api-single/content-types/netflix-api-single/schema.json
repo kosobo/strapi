@@ -1,0 +1,51 @@
+{
+  "kind": "singleType",
+  "collectionName": "netflix_api_singles",
+  "info": {
+    "singularName": "netflix-api-single",
+    "pluralName": "netflix-api-singles",
+    "displayName": "netflix_api_single"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "logo": {
+      "type": "media",
+      "multiple": true,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "imgperfil": {
+      "type": "media",
+      "multiple": true,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "lupa": {
+      "type": "media",
+      "multiple": true,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "catidad_noti": {
+      "type": "integer"
+    },
+    "fila": {
+      "type": "boolean"
+    }
+  }
+}

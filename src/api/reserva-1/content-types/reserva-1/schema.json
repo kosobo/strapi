@@ -1,0 +1,30 @@
+{
+  "kind": "collectionType",
+  "collectionName": "reserva_1s",
+  "info": {
+    "singularName": "reserva-1",
+    "pluralName": "reserva-1s",
+    "displayName": "reserva_1"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "users_permissions_user": {
+      "type": "relation",
+      "relation": "manyToOne",
+      "target": "plugin::users-permissions.user",
+      "inversedBy": "usuario"
+    },
+    "envento": {
+      "type": "relation",
+      "relation": "manyToOne",
+      "target": "api::envento.envento",
+      "inversedBy": "evento"
+    },
+    "numeroEntradas": {
+      "type": "integer"
+    }
+  }
+}

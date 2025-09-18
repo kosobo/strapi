@@ -1,0 +1,37 @@
+{
+  "kind": "collectionType",
+  "collectionName": "netflix_api_collections",
+  "info": {
+    "singularName": "netflix-api-collection",
+    "pluralName": "netflix-api-collections",
+    "displayName": "netflix_api_collection"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "cartelera": {
+      "type": "media",
+      "multiple": true,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "fecha_pelicula": {
+      "type": "string"
+    },
+    "duracion_pelicula_minutos": {
+      "type": "integer"
+    },
+    "tipo_pelicula": {
+      "type": "string"
+    },
+    "descropcion_pelicula": {
+      "type": "text"
+    }
+  }
+}

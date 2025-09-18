@@ -1,0 +1,18 @@
+{
+  "kind": "singleType",
+  "collectionName": "politicas",
+  "info": {
+    "singularName": "politica",
+    "pluralName": "politicas",
+    "displayName": "politica"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "terminos": {
+      "type": "string"
+    }
+  }
+}

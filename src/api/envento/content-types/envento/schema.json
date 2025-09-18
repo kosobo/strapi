@@ -1,0 +1,37 @@
+{
+  "kind": "collectionType",
+  "collectionName": "enventos",
+  "info": {
+    "singularName": "envento",
+    "pluralName": "enventos",
+    "displayName": "envento"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "nombre": {
+      "type": "string",
+      "required": true
+    },
+    "fecha": {
+      "type": "date",
+      "required": true
+    },
+    "lugar": {
+      "type": "string",
+      "required": true
+    },
+    "descripcion": {
+      "type": "text",
+      "required": true
+    },
+    "evento": {
+      "type": "relation",
+      "relation": "oneToMany",
+      "target": "api::reserva-1.reserva-1",
+      "mappedBy": "envento"
+    }
+  }
+}
